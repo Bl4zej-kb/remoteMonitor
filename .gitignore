@@ -2,3 +2,4 @@
 .vscode/*
 !.vscode/settings.json
 lib/conn/conn.hpp
+!*README
